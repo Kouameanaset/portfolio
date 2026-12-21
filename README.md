@@ -7,7 +7,7 @@ Portfolio personnel d'un étudiant en Techniques de l'informatique (Cégep Saint
 ## Contenu
 
 - **Accueil** : présentation et sélection de projets.
-- **Projets** : 14 réalisations avec filtres (Web, Logiciel et réseau, Mobile), descriptions détaillées et liens vers le code quand le dépôt est public.
+- **Projets** : 15 réalisations avec filtres (Web, Logiciel et réseau, Mobile), descriptions détaillées et liens vers le code quand le dépôt est public.
 - **À propos** : parcours, compétences, formation et expérience.
 - **Contact** : formulaire qui prépare un courriel dans l'application de messagerie.
 - **CV** : version PDF téléchargeable (`cv/cv_kouame.pdf`).

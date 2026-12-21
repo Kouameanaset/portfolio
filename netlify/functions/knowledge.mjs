@@ -19,25 +19,26 @@ Contact : page Contact du portfolio, courriel chrisoreste@outlook.com. CV en PDF
 
 Compétences :
 - Langages : Java, C#, Python, PHP, Kotlin, C, C++, JavaScript, Haskell, HTML, CSS, SQL
-- Frameworks et bibliothèques : React, React Native, Laravel, Blade, Bootstrap, Tailwind CSS, Electron, .NET, ASP.NET MVC, GraphQL, API REST
+- Frameworks et bibliothèques : React, React Native, Jetpack Compose, Laravel, Blade, Bootstrap, Tailwind CSS, Electron, .NET, ASP.NET MVC, GraphQL, API REST
 - Bases de données : Microsoft SQL Server, MySQL
-- Outils : Git/GitHub, Docker, Docker Compose, Nginx, Postman, Expo, Jest, Visual Studio, VS Code, PhpStorm, WebStorm, IntelliJ, DataGrip, Android Studio, Figma
+- Outils : Git/GitHub, Bitbucket, Docker, Docker Compose, Nginx, Postman, Expo, Jest, Visual Studio, VS Code, PhpStorm, WebStorm, IntelliJ, DataGrip, Android Studio, Figma
 - Réseaux et systèmes : Windows, Linux, serveurs SSH/HTTP, protocoles FTP/HTTP, sockets, machines virtuelles, chiffrement RSA/AES/TripleDES
 
 Projets :
-1. Sheet Happens : application web de fiches de personnages pour Donjons et Dragons (inscription, connexion, routes protégées). React, Laravel, MySQL, Docker. Trois dépôts : frontend, backend, infrastructure. Contexte d'authentification, configuration CORS, environnement Docker.
-2. WireChat : application de clavardage web, mobile et bureau (amis, messages privés, serveurs avec canaux, notifications, temps réel). React, React Native (Expo), Electron, GraphQL, WebSocket, Docker Compose derrière Nginx, API Laravel (REST pour l'authentification). Projet d'école en cours, non terminé.
-3. Location de voitures : application de gestion d'un parc automobile, clients, réservations, paiements, tableau de bord. React, Tailwind CSS, Laravel, MySQL, Docker/Sail. Vérification de disponibilité et des conflits de dates. Code : github.com/Kouameanaset/location-voiture-front et github.com/Kouameanaset/location-voitures-api
-4. Gestion de bibliothèque : application Laravel bilingue (FR/EN), CRUD livres/auteurs/catégories, Blade, Form Requests, factories et seeders. Code : github.com/Kouameanaset/BibliothequeApp
-5. Boggle multijoueur : jeu C# WinForms, architecture client-serveur par sockets.
-6. Jeu de plateforme : Unity, C#, Photon Fusion, multijoueur.
-7. Serveur HTTP : C#, requêtes GET/POST, sessions, cookies, compression GZip/Brotli.
-8. Jeu de dames : Java, règles internationales, approche TDD.
-9. Résultats étudiants : application Android en Java avec base locale.
-10. Sites web dynamiques : React, JavaScript, MVC.
-11. Jeu de mémoire : Java, patron Singleton.
-12. Client FTP : C#.
-13. Scripts de sécurité : C#, chiffrement hybride RSA/AES/TripleDES.
-14. Filtres de courriels : Java, expressions logiques.
+1. PokeLedger : application Android de gestion de collection de cartes Pokémon (reconnaissance des cartes avec la caméra, classeurs virtuels, objectifs, statistiques, import et export CSV, interface en français et en anglais). Projet d'école réalisé en équipe de neuf en novembre et décembre 2026. Kotlin, Jetpack Compose, CameraX, ML Kit, Bitbucket Pipelines. Contribution de Chris, côté Android : collection et filtres, contenu des classeurs, formulaire d'objectifs, confirmation des imports CSV, lecture des numéros imprimés sur les cartes, ajout manuel d'une carte introuvable, mise en place du pipeline d'intégration continue. L'API (Express, TypeScript, Prisma, MariaDB, Redis) a été développée par d'autres membres de l'équipe. Dépôts privés.
+2. Sheet Happens : application web de fiches de personnages pour Donjons et Dragons (inscription, connexion, routes protégées). React, Laravel, MySQL, Docker. Trois dépôts : frontend, backend, infrastructure. Contexte d'authentification, configuration CORS, environnement Docker.
+3. WireChat : application de clavardage web, mobile et bureau (amis, messages privés, serveurs avec canaux, notifications, temps réel). React, React Native (Expo), Electron, GraphQL, WebSocket, Docker Compose derrière Nginx, API Laravel (REST pour l'authentification). Projet d'école en cours, non terminé.
+4. Location de voitures : application de gestion d'un parc automobile, clients, réservations, paiements, tableau de bord. React, Tailwind CSS, Laravel, MySQL, Docker/Sail. Vérification de disponibilité et des conflits de dates. Code : github.com/Kouameanaset/location-voiture-front et github.com/Kouameanaset/location-voitures-api
+5. Gestion de bibliothèque : application Laravel bilingue (FR/EN), CRUD livres/auteurs/catégories, Blade, Form Requests, factories et seeders. Code : github.com/Kouameanaset/BibliothequeApp
+6. Boggle multijoueur : jeu C# WinForms, architecture client-serveur par sockets.
+7. Jeu de plateforme : Unity, C#, Photon Fusion, multijoueur.
+8. Serveur HTTP : C#, requêtes GET/POST, sessions, cookies, compression GZip/Brotli.
+9. Jeu de dames : Java, règles internationales, approche TDD.
+10. Résultats étudiants : application Android en Java avec base locale.
+11. Sites web dynamiques : React, JavaScript, MVC.
+12. Jeu de mémoire : Java, patron Singleton.
+13. Client FTP : C#.
+14. Scripts de sécurité : C#, chiffrement hybride RSA/AES/TripleDES.
+15. Filtres de courriels : Java, expressions logiques.
 
 Intérêts : développement web et mobile, DevOps (Docker, déploiement), et l'intégration de l'IA dans des applications (ce chatbot en est un exemple : fonction serverless Netlify qui appelle l'API Gemini de Google).`;
